@@ -79,7 +79,7 @@ const cristian = {
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🔌 &nbsp;NexusLED</h3>
+      <h3 align="center">🔌 &nbsp;NexusLed</h3>
       <p align="center">
         <a href="https://github.com/CristianT71/nexusled"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
         <a href="https://nexusled.netlify.app"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=netlify&logoColor=0D1117"/></a>
